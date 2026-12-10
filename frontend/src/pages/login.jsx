@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import axios from "axios";
 import { useAuth } from "../context/authContext";
+import { loginUser } from "../services/authServices";
 
 function Login() {
   const navigate = useNavigate();
@@ -15,13 +15,9 @@ function Login() {
     setError("");
 
     try {
-      const response = await axios.post(
-        "http://localhost:5000/api/auth/login",
-        { email, password }
-      );
-
-      const user = response.data.user;
-      const token = response.data.token;
+      const response = await loginUser({ email, password });
+      const user = response.user;
+      const token = response.token;
 
       login(user, token);
       navigate(user.role === "admin" ? "/admin" : "/dashboard");
