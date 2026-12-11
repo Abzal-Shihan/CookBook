@@ -4,9 +4,17 @@ A full-stack recipe management web application that allows users to discover, ex
 
 Built using the MERN stack, CookBook focuses on a user-friendly interface, responsive design, secure authentication, and practical recipe management features.
 
-## 🚀 Features
+## Live Demo
 
-### 👤 User
+Explore the deployed application:
+
+🔗 **[CookBook – Live Website](https://cookbook-coral-five.vercel.app/)**
+
+Frontend hosted on Vercel | Backend hosted on Render | Database hosted on MongoDB Atlas
+
+## Features
+
+### User
 - Register and log in securely.
 - Browse and explore available recipes.
 - View detailed recipe information.
@@ -16,13 +24,13 @@ Built using the MERN stack, CookBook focuses on a user-friendly interface, respo
 - Write reviews and provide ratings.
 - Manage personal dashboard and recipes.
 
-### 👨‍💼 Admin
+### Admin
 - Access a dedicated admin dashboard.
 - Manage recipes and platform content.
 - Monitor recipe activities.
 - Manage administrative operations.
 
-### 🍳 Recipe Management
+### Recipe Management
 - Create and publish recipes.
 - View complete recipe details.
 - Update existing recipes.
@@ -30,7 +38,7 @@ Built using the MERN stack, CookBook focuses on a user-friendly interface, respo
 - Organize and explore recipes.
 - Review and rate recipes.
 
-## 🧑‍💻 Tech Stack
+## Tech Stack
 
 ### Frontend
 - React.js
@@ -62,7 +70,7 @@ Built using the MERN stack, CookBook focuses on a user-friendly interface, respo
 - Optimized navigation for different screen sizes.
 - Adaptable recipe cards and dashboard layouts.
 
-## 🔐 Authentication & Security
+## Authentication & Security
 - JWT-based authentication.
 - Secure user login and registration.
 - Password hashing.
@@ -70,7 +78,7 @@ Built using the MERN stack, CookBook focuses on a user-friendly interface, respo
 - Role-based admin access.
 - Token-based API authorization.
 
-## 📦 Installation
+## Installation
 
 ### 1. Clone the repository
 
@@ -128,7 +136,7 @@ npm run dev
 
 The application will be available at the local Vite development URL.
 
-## 🌐 Deployment
+## Deployment
 
 CookBook is deployed using separate frontend and backend hosting services.
 
@@ -200,7 +208,7 @@ CookBook/
     └── vercel.json
 ```
 
-## 🌟 Future Improvements
+## Future Improvements
 - Advanced recipe search and filtering.
 - Recipe categories and sorting.
 - Pagination for recipe listings.
@@ -209,7 +217,7 @@ CookBook/
 - Enhanced user profile management.
 - Improved analytics and admin dashboard.
 
-## 👨‍💻 Author
+## Author
 
 **Abzal Shihan**
 
